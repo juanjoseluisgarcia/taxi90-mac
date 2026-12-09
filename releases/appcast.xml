@@ -1,0 +1,22 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Taxi90</title>
+        <item>
+            <title>1.1</title>
+            <pubDate>Wed, 09 Dec 2026 22:55:53 +0000</pubDate>
+            <link>https://juanjoseluisgarcia.github.io/taxi90-mac/</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Taxi90 1.1
+
+- Avisos en el Mac: una nueva reserva o un servicio asignado llegan al momento; al hacer clic se abre la reserva
+- Los conductores ven en el Mac sus servicios, próximos y pasados, con cómo llegar a la recogida y el teléfono del cliente
+- Estadísticas y Usuarios tienen un botón Actualizar, y ⌘R actualiza la sección que estás viendo
+- La app busca versiones nuevas y las instala con tu permiso (Taxi90 → Buscar actualizaciones…)
+]]></description>
+            <enclosure url="https://juanjoseluisgarcia.github.io/taxi90-mac/releases/Taxi90-1.1.dmg" length="5992099" type="application/octet-stream" sparkle:edSignature="d3tE0FlhetSSfwH9nhzCFJWNF6v10aZ1zctLencRACoXOvDIui1Ze7gTN8Gv2lF1nIXCfwcqcbTJe0v3SdIyBw=="/>
+        </item>
+    </channel>
+</rss>
