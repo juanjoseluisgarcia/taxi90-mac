@@ -3,6 +3,23 @@
     <channel>
         <title>Taxi90</title>
         <item>
+            <title>1.2</title>
+            <pubDate>Tue, 15 Dec 2026 15:32:49 +0000</pubDate>
+            <link>https://juanjoseluisgarcia.github.io/taxi90-mac/</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Taxi90 1.2
+
+- Al actualizar sigues con la sesión iniciada: ya no hace falta volver a entrar
+- Al cerrar sesión se borra también la sesión guardada por versiones anteriores
+]]></description>
+            <enclosure url="https://juanjoseluisgarcia.github.io/taxi90-mac/releases/Taxi90-1.2.dmg" length="5992136" type="application/octet-stream" sparkle:edSignature="Qb9U411bNZIaRiAAp8AaRgIsYDNees9Vm0/bOV462MTaTTIn/xpR/Rh4acXhLG6g3UHwykESWvJtlqAb/yJRBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://juanjoseluisgarcia.github.io/taxi90-mac/releases/Taxi904-3.delta" sparkle:deltaFrom="3" length="102290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UxaVXQnYOArVYgLl8iaTzH9HtTIvcrW/6lzx7o8oZC2yM6JvsJOofF9F4PZHGYe1embCNYZ/H3c7iGlYXjwgDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1</title>
             <pubDate>Wed, 09 Dec 2026 22:55:53 +0000</pubDate>
             <link>https://juanjoseluisgarcia.github.io/taxi90-mac/</link>
