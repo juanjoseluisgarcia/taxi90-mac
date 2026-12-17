@@ -3,6 +3,23 @@
     <channel>
         <title>Taxi90</title>
         <item>
+            <title>1.3</title>
+            <pubDate>Thu, 17 Dec 2026 18:59:34 +0000</pubDate>
+            <link>https://juanjoseluisgarcia.github.io/taxi90-mac/</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Taxi90 1.3
+
+- Los avisos llegan al Mac aunque los hayas activado después en Ajustes del Sistema, sin tener que reiniciar la app
+]]></description>
+            <enclosure url="https://juanjoseluisgarcia.github.io/taxi90-mac/releases/Taxi90-1.3.dmg" length="6004041" type="application/octet-stream" sparkle:edSignature="SHUfuEE0k5aOPXHr7fJI6O4zL/a/MWO+k1Y/PBIVRaHrzWmLddOQi99fX81pQ4CPjSAOzZKR2rH6B2iqRJqgAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://juanjoseluisgarcia.github.io/taxi90-mac/releases/Taxi905-4.delta" sparkle:deltaFrom="4" length="275330" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/F0T/5yquonBvQ8pDMSlUMETsFkxU8HvIsMIox9xGIsnK9DF5ddtLwBy9M8dVI2i33ablgMT/VbmkCyUfjSmDg=="/>
+                <enclosure url="https://juanjoseluisgarcia.github.io/taxi90-mac/releases/Taxi905-3.delta" sparkle:deltaFrom="3" length="289118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tSmPR5BbGTpt8RJDLpzGGqNMtUNxj+7W4NJLVd/ivzWk6/jpGwfopCTDRVJZlZiJPj34F37i6lYX12Hok825AQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2</title>
             <pubDate>Tue, 15 Dec 2026 15:32:49 +0000</pubDate>
             <link>https://juanjoseluisgarcia.github.io/taxi90-mac/</link>
